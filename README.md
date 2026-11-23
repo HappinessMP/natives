@@ -45,6 +45,13 @@ Puts a prop (an extra model like a hat or glasses) on the char at the given posi
   links them to their page.
 - Tables, **bold**, `code` and [links](https://happinessmp.net) work.
 
+## Editor definitions
+
+The website also builds the editor definitions from these files: `hmp-definitions.lua` (Lua
+Language Server) and `hmp-definitions.d.ts` (TypeScript / JavaScript), with every native and the
+HappinessMP script functions. Download them on [happinessmp.net/natives](https://happinessmp.net/natives),
+setup in [Editor Setup](https://happinessmp.net/docs/scripting/editor-setup).
+
 ## License
 
 The descriptions are licensed under
