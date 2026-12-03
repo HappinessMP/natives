@@ -3,11 +3,11 @@
 ## Declaration
 ```cpp
 // 0x7DA237BC
-void DELETE_MISSION_TRAIN(int& carIndex);
+void DELETE_MISSION_TRAIN(int carIndex);
 ```
 
 ### Arguments
-- **int&:** carIndex
+- **int:** carIndex
 
 ### Results
 
